@@ -1222,7 +1222,7 @@ export default function Home() {
               Intern — Fullstack Developer / IT Support
             </h3>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm mt-1">
-              <span className="text-[#4ea0e6] font-medium">Socia I.T Solutions</span>
+              <span className="text-[#4ea0e6] font-medium">Municiplality Of Carcar</span>
               <span className="text-gray-400">•</span>
               <span className={isDarkMode ? "text-slate-400" : "text-gray-500"}>Carcar Cebu City, PH</span>
             </div>
